@@ -12,6 +12,7 @@ html,
 body {
   padding: 0;
   margin: 0;
+  scrollbar-gutter: stable;
 }
 /* check and remove */
 body {
@@ -20,17 +21,17 @@ body {
   font-size: 16px;
 }
 
+.overflow-hidden {
+  overflow: hidden;
+}
+
 .strategy {
   overflow: hidden;
   * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-  }
-
-  .overflow-hidden {
-    overflow: hidden;
-  }
+  } 
 
   .container {
     max-width: 1230px;
@@ -886,5 +887,18 @@ body {
     font-weight: 600;
     font-size: clamp(22px, 4vw, 28px);
     margin-bottom: 16px;
+  }
+}
+
+.close-strategy-modal {
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  transition: opacity .3s;
+  &:hover {
+    opacity: .5;
   }
 }

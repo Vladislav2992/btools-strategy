@@ -70,8 +70,8 @@ function openStrategyModal() {
 
   openBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      const modal = document.querySelector('.strategy-modal')
-      modal.classList.add('active')
+      document.querySelector('.strategy-modal')?.classList.add('active')
+      document.body.classList.add('overflow-hidden')
     })
   })
 }
@@ -84,6 +84,7 @@ function closeStrategyModal() {
   closeBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelector('.strategy-modal')?.classList.remove('active')
+      document.body.classList.remove('overflow-hidden')
     })
   })
 }
